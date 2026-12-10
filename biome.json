@@ -1,0 +1,13 @@
+{
+  "files": {
+    "includes": [
+      "**",
+      "!bun.lock",
+      "!web/data/wrapped-2026*.json",
+      "web/data/wrapped-2026.sample.json"
+    ]
+  },
+  "formatter": { "indentStyle": "space", "lineWidth": 100 },
+  "css": { "parser": { "cssModules": false } },
+  "linter": { "rules": { "preset": "recommended" } }
+}

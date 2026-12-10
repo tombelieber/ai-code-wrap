@@ -1,0 +1,27 @@
+{
+  "name": "code-wrapped-2026",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.4.5",
+  "engines": {
+    "bun": ">=1.4.0"
+  },
+  "scripts": {
+    "check:fast": "biome check .",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "collect": "bun scripts/collect.ts",
+    "collect:public": "bun scripts/collect.ts --public-only",
+    "video": "bun scripts/export-video.ts",
+    "wrap": "bun run collect && bun run video",
+    "dev": "bun scripts/dev.ts",
+    "check": "bun run --parallel check:fast typecheck test"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@types/bun": "1.3.14",
+    "playwright": "1.65.2",
+    "typescript": "6.0.3"
+  }
+}
