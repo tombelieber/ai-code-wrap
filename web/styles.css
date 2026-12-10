@@ -408,10 +408,25 @@ body {
 }
 
 /* Slide 0: Cinematic Opening Title Card */
+.open-hero-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.open-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3.5px solid #09090b;
+  box-shadow: 0 8px 20px rgba(9, 9, 11, 0.25);
+}
+
 .open-emblem {
-  width: 66px;
-  height: 66px;
-  border-radius: 18px;
+  width: 62px;
+  height: 62px;
+  border-radius: 16px;
   background: #09090b;
   color: #d4ff00;
   display: grid;
@@ -809,6 +824,42 @@ body {
 }
 
 /* Slide 9: Full-Screen Viral Outro & Brand CTA */
+.outro-creator {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.outro-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #09090b;
+  box-shadow: 0 8px 20px rgba(9, 9, 11, 0.22);
+}
+
+.outro-creator-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.outro-handle {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #09090b;
+}
+
+.outro-sub {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #222600;
+}
+
 .outro-card {
   background: #09090b;
   color: #f6f6f2;
@@ -914,7 +965,7 @@ body {
   left: 0;
   right: 0;
   z-index: 30;
-  padding: 11px 18px max(14px, env(safe-area-inset-bottom));
+  padding: 9px 18px max(12px, env(safe-area-inset-bottom));
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -925,6 +976,20 @@ body {
   font-weight: 700;
   letter-spacing: 0.02em;
   pointer-events: none;
+}
+
+.sig-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sig-avatar {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid #d4ff00;
 }
 
 .sig-count {

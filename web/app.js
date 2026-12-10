@@ -194,7 +194,10 @@ function buildSlides(data) {
   return [
     // Slide 0: CINEMATIC OPENING TITLE CARD (Acid Lime Full-Bleed)
     `
-      <div class="open-emblem anim-1 anim-pulse">${BRAND_EMBLEM}</div>
+      <div class="open-hero-row anim-1">
+        <img class="open-avatar anim-pulse" src="./assets/creator-avatar.jpg" alt="@tombelieber" width="72" height="72" />
+        <div class="open-emblem">${BRAND_EMBLEM}</div>
+      </div>
       <div class="mega-year anim-1">2026</div>
       <h1 class="headline anim-2">Your Git &amp; AI Roast is ready.</h1>
       <div class="open-stamp anim-2">NO GLAZING · ONLY RECEIPTS</div>
@@ -372,16 +375,18 @@ function buildSlides(data) {
 
     // Slide 9: FULL-SCREEN VIRAL OUTRO & BRAND CTA (Acid Lime Full-Bleed)
     `
-      <div class="open-emblem anim-1 anim-pulse">${BRAND_EMBLEM}</div>
+      <div class="outro-creator anim-1">
+        <img class="outro-avatar anim-pulse" src="./assets/creator-avatar.jpg" alt="@tombelieber" width="60" height="60" />
+        <div class="outro-creator-meta">
+          <div class="outro-handle">@tombelieber</div>
+          <div class="outro-sub">X · GITHUB · GIT ROAST '26</div>
+        </div>
+      </div>
       <h2 class="headline anim-1">Dare to roast your own 2026?</h2>
       <div class="outro-card anim-2">
         <div class="outro-kicker">RUN VIA CLAUDE · CODEX · CURSOR · ANTIGRAVITY</div>
         <div class="outro-url">github.com/tombelieber/ai-code-wrap</div>
         <div class="outro-steps">Paste the GitHub URL to your coding agent → get your author-verified 30s 9:16 Roast Reel in one command (<code>bun run wrap</code>).</div>
-      </div>
-      <div class="outro-author anim-3">
-        <span>GIT ROAST '26</span>
-        <span>BUILT BY @TOMBELIEBER</span>
       </div>
       <div class="poster-mini-controls anim-3">
         <button type="button" class="mask-toggle" id="maskToggleBtn">Share-Safe Codenames: OFF</button>
