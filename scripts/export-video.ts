@@ -13,9 +13,9 @@ const codenamesPath = join(webRoot, "data", "codenames.json");
 const BPM = 104;
 const BAR_MS = (60 / BPM) * 4 * 1000; // 2307.69ms per 4-beat bar
 
-// 12-bar exact beat-synced Reel structure (27.69s total)
-// Slides 0..7 = 1 bar each (punchy downbeat cuts); Slides 8 & 9 = 2 bars each (2027 Mirror + Viral Outro)
-const SLIDE_BARS = [1, 1, 1, 1, 1, 1, 1, 1, 2, 2];
+// 20-bar exact beat-synced Reel structure (46.15s total, 5 exact 4-bar chord loops)
+// 2 full bars (4.62s) per slide so every chart and roast line is comfortable to read
+const SLIDE_BARS = [2, 2, 2, 2, 2, 2, 2, 2, 2, 2];
 
 const mimeTypes: Record<string, string> = {
   ".html": "text/html; charset=utf-8",
