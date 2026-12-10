@@ -29,4 +29,4 @@ const server = Bun.serve({
   },
 });
 
-console.log(`code-wrapped-2026 listening at http://127.0.0.1:${server.port}`);
+console.log(`ai-code-wrap listening at http://127.0.0.1:${server.port}`);

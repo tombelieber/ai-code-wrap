@@ -6,7 +6,7 @@ import { chromium } from "playwright";
 
 const webRoot = resolve("web");
 const outDir = resolve("exports");
-const outFile = join(outDir, "roast-wrapped-2026-reel.mp4");
+const outFile = join(outDir, "ai-code-wrap-reel.mp4");
 const dataPath = join(webRoot, "data", "wrapped-2026.json");
 const codenamesPath = join(webRoot, "data", "codenames.json");
 

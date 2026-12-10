@@ -1,4 +1,4 @@
-# code-wrapped-2026
+# ai-code-wrap
 
 Spotify Wrapped-style interactive **2026 Git + GitHub + AI Wrap** generator and static web app.
 

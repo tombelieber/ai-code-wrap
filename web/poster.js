@@ -183,7 +183,7 @@ export function renderStoryPoster(canvas, data, opts = {}) {
 
   ctx.fillStyle = "rgba(246,246,242,0.68)";
   ctx.font = '600 24px "IBM Plex Mono", monospace';
-  ctx.fillText("Get your 2026 Roast -> github.com/tombelieber/code-wrapped-2026", 84, 1852);
+  ctx.fillText("Get your 2026 Roast -> github.com/tombelieber/ai-code-wrap", 84, 1852);
 }
 
 /**
@@ -269,7 +269,7 @@ export function renderXCardPoster(canvas, data, opts = {}) {
   ctx.fillStyle = "rgba(246,246,242,0.68)";
   ctx.font = '600 18px "IBM Plex Mono", monospace';
   ctx.fillText(
-    `Peak ${String(data.clock.peakHour ?? 0).padStart(2, "0")}:00 HKT · ${data.ai.coAuthoredPct}% AI · Get yours -> github.com/tombelieber/code-wrapped-2026`,
+    `Peak ${String(data.clock.peakHour ?? 0).padStart(2, "0")}:00 HKT · ${data.ai.coAuthoredPct}% AI · Get yours -> github.com/tombelieber/ai-code-wrap`,
     58,
     568,
   );

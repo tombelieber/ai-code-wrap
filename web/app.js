@@ -376,7 +376,7 @@ function buildSlides(data) {
       <h2 class="headline anim-1">Dare to roast your own 2026?</h2>
       <div class="outro-card anim-2">
         <div class="outro-kicker">RUN VIA CLAUDE · CODEX · CURSOR · ANTIGRAVITY</div>
-        <div class="outro-url">github.com/tombelieber/code-wrapped-2026</div>
+        <div class="outro-url">github.com/tombelieber/ai-code-wrap</div>
         <div class="outro-steps">Paste the GitHub URL to your coding agent → get your author-verified 30s 9:16 Roast Reel in one command (<code>bun run wrap</code>).</div>
       </div>
       <div class="outro-author anim-3">

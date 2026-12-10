@@ -270,7 +270,8 @@ function collectLocalRepo(
   matcher: AuthorMatcher,
 ): Repo | null {
   const relPath = relative(devRoot, repoDir);
-  if (basename(repoDir) === "code-wrapped-2026") return null;
+  if (basename(repoDir) === "ai-code-wrap" || basename(repoDir) === "code-wrapped-2026")
+    return null;
 
   const remote = runCmd(["git", "-C", repoDir, "remote", "get-url", "origin"]) ?? "";
   const hasUpstream = Boolean(runCmd(["git", "-C", repoDir, "remote", "get-url", "upstream"]));
