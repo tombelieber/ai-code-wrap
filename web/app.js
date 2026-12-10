@@ -202,7 +202,7 @@ function buildSlides(data) {
       <h1 class="headline anim-2">Your Git &amp; AI Roast is ready.</h1>
       <div class="open-stamp anim-2">NO GLAZING · ONLY RECEIPTS</div>
       <p class="lead anim-3"><strong>${fmt(s.totalCommits)} author-verified commits.</strong> Zero forks. Zero teammates. Let's see how many ideas survived.</p>
-      <div class="open-byline anim-3">GIT ROAST '26 · BUILT BY @TOMBELIEBER</div>
+      <div class="open-byline anim-3">X @TANGWINGHO · THREADS @TOMTANG3.AI</div>
       <div class="cta-stack anim-3">
         <button type="button" class="primary-cta" id="startMusicBtn">
           ${ICON_PLAY}
@@ -376,10 +376,10 @@ function buildSlides(data) {
     // Slide 9: FULL-SCREEN VIRAL OUTRO & BRAND CTA (Acid Lime Full-Bleed)
     `
       <div class="outro-creator anim-1">
-        <img class="outro-avatar anim-pulse" src="./assets/creator-avatar.jpg" alt="@tombelieber" width="60" height="60" />
+        <img class="outro-avatar anim-pulse" src="./assets/creator-avatar.jpg" alt="@Tangwingho" width="60" height="60" />
         <div class="outro-creator-meta">
-          <div class="outro-handle">@tombelieber</div>
-          <div class="outro-sub">X · GITHUB · GIT ROAST '26</div>
+          <div class="outro-handle">@Tangwingho</div>
+          <div class="outro-sub">X @TANGWINGHO · THREADS @TOMTANG3.AI</div>
         </div>
       </div>
       <h2 class="headline anim-1">Dare to roast your own 2026?</h2>

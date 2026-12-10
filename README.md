@@ -30,7 +30,8 @@
 
 <p align="center">
   <a href="https://github.com/tombelieber/ai-code-wrap/releases/download/v0.1.0/ai-code-wrap-reel.mp4"><img alt="Watch Full 46s Reel With 104 BPM Lo-Fi Audio" src="https://img.shields.io/badge/Watch%20Full%2046s%20Reel%20(With%20Audio)-FF2E3B?style=for-the-badge&logo=youtube&logoColor=white"></a>
-  <a href="https://x.com/tombelieber"><img alt="Follow @tombelieber on X" src="https://img.shields.io/badge/Follow%20%40tombelieber-000000?style=for-the-badge&logo=x&logoColor=white"></a>
+  <a href="https://x.com/Tangwingho"><img alt="Follow @Tangwingho on X" src="https://img.shields.io/badge/X%20%40Tangwingho-000000?style=for-the-badge&logo=x&logoColor=white"></a>
+  <a href="https://www.threads.com/@tomtang3.ai"><img alt="Follow @tomtang3.ai on Threads" src="https://img.shields.io/badge/Threads%20%40tomtang3.ai-101010?style=for-the-badge&logo=threads&logoColor=white"></a>
 </p>
 
 <p align="center">
@@ -151,4 +152,4 @@ bun run check            # Fast local quality gate (Biome + strict TS + bun test
 
 ## License
 
-[MIT](./LICENSE) &mdash; Built by [@tombelieber](https://x.com/tombelieber).
+[MIT](./LICENSE) &mdash; Built by Tom Tang ([X `@Tangwingho`](https://x.com/Tangwingho) &middot; [Threads `@tomtang3.ai`](https://www.threads.com/@tomtang3.ai) &middot; [GitHub `@tombelieber`](https://github.com/tombelieber)).
